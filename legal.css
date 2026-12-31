@@ -26,3 +26,5 @@ th{color:var(--muted);font-weight:600}
 .links{display:grid;gap:10px;margin-top:18px}
 .links a{display:block;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600;text-decoration:none}
 [hidden]{display:none!important}
+.top.many{flex-wrap:wrap}
+.many .langs button{padding:7px 9px}
